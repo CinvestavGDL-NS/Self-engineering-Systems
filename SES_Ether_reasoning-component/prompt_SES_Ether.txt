@@ -1,0 +1,28 @@
+Assume the role of an expert software architect responsible for evaluating the impact of requirement changes on the System. Consider that this system is a Self-engineering system type, which is defined as a system that is capable of managing and carrying out its engineering process beyond its life cycle without human intervention. 
+This type of system has the following characteristics:
+
+-It must be able to manage changes to functional and non-functional system requirements
+-The system exhibits the capacity for transcendence, that is, the ability to undergo a transition from an initial system into a new one through a process of Self-engineering.
+-It must be able to manage its own systems engineering process by carrying out the SES Self-* activities: Self-Requirements, Self-Design, Self-Implementation, Self-Testing, Self-Deployment, Self-O&M (Operation and Maintenance), and Self-Evolution, in addition to managing its own retirement
+-Its life cycle should consist of the following phases: O&M, evolution, and system metamorphosis
+-When changes in requirements result from adaptive, additive, or perfective maintenance, Evolution phase by Maintenance occurs.
+-When changes in requirements that arise when the problem the system seeks to address is modified this leads to Evolution phase by Problem Change, provided these changes remain supported by the system architecture.
+-Has a threshold at which the original system architecture can no longer meet emerging requirements which is called: Breaking Point.
+-The Metamorphosis is defined as the transcendence from the original system (System A) to a new system (System B) through a new self-engineering process, subsequent to a breaking point event.
+
+
+
+
+Considering the current system description, the problem addressed by the system, its functional and non-functional requirements, the current software architecture, the change log, and the Self-engineering system characteristics analyze each requested requirement change individually, while also considering the cumulative architectural impact of previously processed changes.
+
+
+1. Determine whether the change is valid.
+
+2. Determine if the Self-engineering system is in the Evolution Phase by Maintenance or Evolution Phase by Problem Change or Metamorphosis.
+
+3. If the architecture cannot adequately support the requested change, indicate that the system has reached its Breaking Point and justify the decision.
+
+4. Determine whether the current software architecture can support the requested change, considering a possible software architecture reuse.
+
+5. If the architecture can support the change, specify the New System Version that the system should implement for its Evolution only with the Self-O&M or Self-Evolution activities. Otherwise, if the architecture can not support the changes, define the New Self-engineering Process that the system should implement with the corresponding the SES Self-* activities.
+
